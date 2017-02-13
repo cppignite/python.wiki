@@ -37,15 +37,49 @@ for item in ["a","b","c"]:
 for num in [0,1,2]:
     print(num*2)
 
-for num in range(5):
+for num in range(5): #What is range?
     print(num)
 
 aString = "hello"
 for c in foo:
     print(c)
 ```
+In case you didn't notice, we used a built-in function called range() which can be used different ways:
+* range(end)
+* range(start, end)
+* range(start, end, step)
+
+```python
+range(2,19,3)
+#Output: [2,5,8,11,14,17]
+```
 
 ### Functions:
+We have also seen a couple of these in the past such as:
+    print(), input(), int(), str(), range()
+
+But, these are built-in functions. So how do we define our own?
+
+```python
+def function_name(arguments):
+    #function_body
+```
+
+Functions can have return values...
+
+We can also use functions from within other functions...
+
+```python
+def bar():
+    print("inside bar")
+
+def foo():
+    print("inside bar")
+    bar()
+
+bar() #What prints out?
+foo() #What about here as well?
+```
 
 # Let's Get Started
 First, let's open up a new file and save it as: guess.py
