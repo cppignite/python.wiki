@@ -130,10 +130,15 @@ You got it!
 ```
 
 # Stretch Goals
-## 1. Limited tries
+## 1. Limited tries!
 Let's make the game a little harder! Using what you've learned thus far, implement a way that our program restricts the number of guesses the player can make. In other words, give the player "lives" or, chances they have to guess until they lose the game. 
 
-## 2. Game of Pig
+## 2. Choose your opponent!
+This is just a simple addition. Create a function called chooseOpponent(choice) that passes in the player's choice of either "human" or "computer". If human is picked, your program should obtain input of whatever number is chosen to guess. Otherwise, if it's computer, generate a random number as usual. Don't forget to return the number the opponent (human or computer) chooses.
+
+## Extra: Hangman [Work-in-progress]
+
+## Extra: Game of Pig [Work-in-progress]
 * **Rules**: Two players race to reach 100 points. Each turn, a player repeatedly rolls a die until either a 1 is rolled or the player holds and scores the sum of the rolls (i.e. the turn total). At any time during a player's turn, the player is faced with two decisions:
 
     * **roll** - If the player rolls a
