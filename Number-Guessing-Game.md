@@ -65,10 +65,11 @@ if _name__ == '__main__':
     main()
 ```
 
-Now that everything has been set up, let's go over the list of things that happens in our game:
-1. The computer generates a random number (this is the number we will be trying to guess)
-2. Player inputs their guess
-3. The program checks to see if the player's number is:
+Now that everything has been set up, let's go over the list of things that happens in our game..
+
+1. The computer generates a random number (this is the number we will be trying to guess).
+2. Player inputs their guess.
+3. The program checks to see if the player's number is..
     * Higher?
     * Lower?
     * Or just right :ok_hand:
@@ -94,10 +95,10 @@ You got it!
 ```
 
 # Stretch Goals
-## Limited tries
+## 1. Limited tries
 Let's make the game a little harder! Using what you've learned thus far, implement a way that our program restricts the number of guesses the player can make. In other words, give the player "lives" or, chances they have to guess until they lose the game. 
 
-## Game of Pig
+## 2. Game of Pig
 * **Rules**: Two players race to reach 100 points. Each turn, a player repeatedly rolls a die until either a 1 is rolled or the player holds and scores the sum of the rolls (i.e. the turn total). At any time during a player's turn, the player is faced with two decisions:
 
     * **roll** - If the player rolls a
