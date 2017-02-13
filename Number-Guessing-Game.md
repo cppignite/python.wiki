@@ -1,11 +1,9 @@
 # Overview
 Be a psychic and guess what number the computer is thinking!
 
-In this lesson, we get a more in-depth look at loops and introduce the use of user-defined functions to our repertoire. Functions 
+In this lesson, we get a more in-depth look at loops and introduce the use of user-defined functions to our repertoire. 
 
 We put this knowledge to the test in this lesson by coding a number guessing game. In this guessing game, players must guess a number that is randomly chosen by the computer from 1-100. 
-
-Extracts routine to a function to reuse code. Convey the practicality and advantages of reusing code, clarity of modularity. This is the guessing game where players must guess a randomly chosen number (1-100). They get 7 guesses to find the number. Players are asked to guess a number and then are told whether the number is higher or lower than the real number. 
 
 # New Concepts
 ### Loops:
@@ -80,6 +78,9 @@ def foo():
 bar() #What prints out?
 foo() #What about here as well?
 ```
+
+Finally, why does this matter?
+<Extracts routine to a function to reuse code. Convey the practicality and advantages of reusing code, clarity of modularity.>
 
 # Let's Get Started
 First, let's open up a new file and save it as: guess.py
