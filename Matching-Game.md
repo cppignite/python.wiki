@@ -22,3 +22,4 @@ Now that we have a method initarray that creates an array for us and returns it,
 
 (IMAGE5)
 
+We can now start working on the main part of the program: handling the output of the game and input of the user. This will all be handled within a while loop inside of the main function. We can set the loop to continue while the boolean variable "won" is False, and then within the loop we can set the "won" variable to be True once the user has matched all of the cards (and therefore won the game).
