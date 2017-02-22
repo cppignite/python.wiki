@@ -6,4 +6,11 @@ First, we need to create a main method. This method will be the controller for t
 
 (IMAGE1)
 
-To be able to create our other array (the one which holds the pairs of values) efficiently and to help organize the code, we will create a separate method and call it "initarray." This method should fill an array of size 10 with 5 different pairs of matching values, so that the values are randomly distributed throughout the array. The method then returns this array to the caller. In this initarray method, we will create an array that contains 5 pairs of matching values and call it list: `list = [0, 0, 1, 1, 2, 2, 3, 3, 4, 4]`
+To be able to create our other array (the one which holds the pairs of values) efficiently and to help organize the code, we will create a separate method and call it "initarray." This method should fill an array of size 10 with 5 different pairs of matching values, so that the values are randomly distributed throughout the array. The method then returns this array to the caller. In this initarray method, we will create an array that contains 5 pairs of matching values and call it list: `list = [0, 0, 1, 1, 2, 2, 3, 3, 4, 4]`. We will also create another array that is the one that gets filled with the values and is eventually returned; this array will be called "arr" : `arr = [0] * 10`
+
+(IMAGE2)
+
+Now what we want to do is randomly select a value from the "list" array and put it into the "arr" array, and then delete the value from the "list" array, and then repeat the process until the "list" array is empty and the "arr" array is full. First we will need a variable to hold the index of the "arr" array (`i = 0`). We also need to use a function to generate random integers. We can use the randint function that the random class provides. To use this function, at the beginning of our program we must import it: `from random import randint`
+
+(IMAGE3)
+
