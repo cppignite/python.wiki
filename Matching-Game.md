@@ -26,3 +26,14 @@ We can now start working on the main part of the program: handling the output of
 
 (IMAGE6)
 
+We now want to repeat the process of getting the input from the user, casting it to an integer, and subtracting it by 1. However, this time we will store the value in a variable called "second." We also want to display the result of the 2nd guess, which should show the values of the cards for both guesses. At this point, we have to program the functionality of what to do if the cards do/don't match (if the values from the 2 guesses are equal or not) ***Don't get the indices and values mixed up. The variables "first" and "second" represent the indices, while hiddenarray[first] and hiddenarray[second] represent the values of the cards*** We can check if the values are equal by using an if statement, and if they are not equal, we will reset the values to be 'x' (as if to flip the cards back over and make them hidden again).
+
+(IMAGE7)
+
+The last thing that we need to do in the while loop is check to see if the user has matched all of the cards. If the user has matched all of the cards, then we should set the "won" variable to be True, so that the loop doesn't continue infinitely. To check if the user has matched all of the cards, we will create a new method called checkarray() with 1 parameter, "array" . This parameter will represent the hiddenarray which we will pass in for checking. What this method will do is search the array for any instances of 'x' and will return False if it finds any. If there are no instances of 'x' in the array, then that means that all of the cards have been matched (they are all flipped over). This method purposely returns a True or False value, so that we can set "won" to equal the value returned. To accomplish this, we will create a boolean variable "good" in the method and set it equal to True. Then we have a for loop that checks the value at each index of the array to see if it equals 'x' . If it equals 'x' then we set "good" to be False. Finally, we return the value of "good." Don't forget to set won equal to the result of the checkarray function call inside of the while loop of the main method.
+
+(IMAGE8)
+
+Once outside of the while loop, the user should be greeted with a victory message. Lastly, we need to call the main() method at the end of our code so that the functionality is started when the program is run.
+
+(IMAGE9)
