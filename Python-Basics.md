@@ -2,18 +2,18 @@
 Teaches how to print to the screen and basic math operators.
 
 # New Concepts
-### The Designer screen
+### Expressions
 TBA
 
-### The Blocks screen
+### Data Types
 TBA
 
-### Buttons
+### String Concatenation 
 TBA
 
-### Sounds
+### Storing Values in Variables
 TBA
 
 # Let's Get Started
-### Step 1: Creating a User Interface using the Designer Page
+### Step 1: Let's Print Something!
 TBA
