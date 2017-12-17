@@ -1,5 +1,5 @@
 # Overview
-TBA
+Teaches how to print to the screen and basic math operators.
 
 # New Concepts
 ### The Designer screen
