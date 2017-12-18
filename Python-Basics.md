@@ -1,3 +1,5 @@
+
+***
 # Overview
 Teaches the basics of the programming language Python. Specifically, printing to the screen, expressions, data types, string concatenation, and storing values into variables. 
 
@@ -87,3 +89,7 @@ Example: `print(7%3) #Prints the remainder of this expression`
 # Let's Get Started
 ### Step 1: Let's Print Something!
 TBA
+
+***
+
+***
