@@ -9,8 +9,8 @@ We are going to want to display text on the screen. The way we do that is by the
 
 `>> Hello World` 
 
-### Expressions
-TBA
+## Expressions
+
 
 ### Data Types
 TBA
