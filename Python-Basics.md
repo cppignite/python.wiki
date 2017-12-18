@@ -14,32 +14,45 @@ When coding in Python, there are both logical operators and mathematical operato
 First, let us take a look at logical operators, which enable the code to make decisions based on the conditions provided by logic statements; statements or expressions created using logic operators. 
 
 = 
-Assigns a variable to a value
-Example: `x=1 #Assigns the value ‘1’ to the variable x`
+
+* Assigns a variable to a value
+
+* Example: `x=1 #Assigns the value ‘1’ to the variable x`
 
 == 
-Tests a value
-Example: `x==y #Tests if the value in the variable x is equal to the value in the variable y`
+
+* Tests a value
+
+* Example: `x==y #Tests if the value in the variable x is equal to the value in the variable y`
 
 != 
-“Not equal”
-Example: `x!=y #Tests if the value in x is NOT equal to the value in y`
+* “Not equal”
+
+* Example: `x!=y #Tests if the value in x is NOT equal to the value in y`
 
 > 
-Tests if the left value is greater than the value on the right
-Example: `x>y #Tests if the value in x is greater than the value in y`
+
+* Tests if the left value is greater than the value on the right
+
+* Example: `x>y #Tests if the value in x is greater than the value in y`
 
 >= 
-Tests if the left value is greater than OR equal to the value on the right
-Example: `x>=y #Tests if the value in x is greater than OR equal to the value in y`
+
+* Tests if the left value is greater than OR equal to the value on the right
+
+* Example: `x>=y #Tests if the value in x is greater than OR equal to the value in y`
 
 < 
-Tests if the left value is less than the value on the right
-Example `x<y #Tests if the value in x is less than the value in y`
+
+* Tests if the left value is less than the value on the right
+
+* Example `x<y #Tests if the value in x is less than the value in y`
 
 <= 
-Tests if the left value is less than OR equal to the value on the right
-Example: `x<=y #Tests if the value in x is less than OR equal to the value in y`
+
+* Tests if the left value is less than OR equal to the value on the right
+
+* Example: `x<=y #Tests if the value in x is less than OR equal to the value in y`
 
 Now for mathematical operators, which let the code perform mathematical expressions, such as addition, subtraction, multiplication, division, and much more.
 + 
