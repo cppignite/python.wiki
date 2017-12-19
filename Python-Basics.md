@@ -186,8 +186,10 @@ Output `>> HelloWorld`
 ### Storing Values in Variables
 We can store certain values into variables using the logical operator "=" as shown in the previous examples.
 ```python
-x=3 #The "=" assigns the value 3 to the variable x, and now when we call x, it represents the value 3
-y=2.5 #And here, "=" assigns the value 2.5 to the variable y, now when we call y, it represents the value 2.5
+x=3 #The "=" assigns the value 3 to the variable x,
+    #And now when we call x, it represents the value 3
+y=2.5 #And here, "=" assigns the value 2.5 to the variable y
+      #Now when we call y, it represents the value 2.5
 ```
 
 # Let's Get Started
