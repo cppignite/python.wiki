@@ -6,8 +6,9 @@ Teaches the basics of the programming language Python. Specifically, printing to
 ### Printing on the Screen
 We are going to want to display text on the screen. The way we do that is by the use of a Python function called print(). We can print strings such as
 
-`print("Hello World")`
-
+```python
+print("Hello World")
+```
 `>> Hello World` 
 
 ### Expressions
