@@ -84,7 +84,7 @@ x >= y # Tests if the value in x is greater than OR equal to the value in y
 * Example 
 ```python
 x < y # Tests if the value in x is less than the value in y
-`
+```
 
 "<="
 
