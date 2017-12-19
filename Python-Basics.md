@@ -26,6 +26,14 @@ First, let us take a look at logical operators, which enable the code to make de
 x = 1 # Assigns the value ‘1’ to the variable x
 
 y = 2 # Assigns the value '2' to the variable y
+
+print(x)
+print(y)
+```
+Output:
+```
+>> 1
+>> 2
 ```
 
 "=="
@@ -38,7 +46,10 @@ y = 2 # Assigns the value '2' to the variable y
 
 * “Not equal”
 
-* Example: `x!=y #Tests if the value in x is NOT equal to the value in y`
+* Example: 
+```python
+x != y # Tests if the value in x is NOT equal to the value in y
+```
 
 ">" 
 
