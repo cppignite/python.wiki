@@ -48,7 +48,7 @@ print(x == y) # Should return false because x = 1 and y = 2
 ```
 Output:
 
-`>> false'
+`>> false`
 
 "!="
 
