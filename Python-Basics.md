@@ -40,7 +40,13 @@ Output:
 
 * Tests a value
 
-* Example: `x==y #Tests if the value in the variable x is equal to the value in the variable y`
+* Example: 
+```python
+x == y # Tests if the value in the variable x is equal to the value in the variable y
+print(x == y) # Should return false because x = 1 and y = 2
+```
+Output:
+`>> false'
 
 "!="
 
