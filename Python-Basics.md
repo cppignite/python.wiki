@@ -154,22 +154,41 @@ print(7%3) #Prints the remainder of this expression`
 Output:
 `>> 1`
 
-"Syntax Error"
-What happens when you type in (3 2 +)?
-
 ### Data Types
-Data types refer to the kind of information that is being stored into a variable.
+Data types refer to the kind of information that is being stored into a variable. There are three types of data types we will be focusing on for now: ints, floats, and Strings.
+##### INTS
+An int type variable stores an integer; a whole number.
+```python
+x=5 #Here, x is a variable with the data type int
+```
 
-"Syntax Error"
-What happens when we forget a quote at the end of a string? 'hello
+##### FLOATS
+A float type variable stores a decimal.
+```python
+x=4.2 #This time, x is a decimal, so it is of the data type float
+```
+
+##### STRINGS
+A string type variable stores letters, or text.
+```python
+x="Hello World" #When storing a string, we use quotes, and here, x stores the string "Hello World"
+```
 
 ### String Concatenation
 String concatenation is when you combine two strings to make a single string.
+```python
+x="Hello"
+y="World"
+print(x+y)
+```
+Output `>> HelloWorld`
 
-"Syntax Error"
-What happens when we combine two different data types? e.g. "Hello" + 42
 ### Storing Values in Variables
-We can store certain values into variables using the logical operator "="
+We can store certain values into variables using the logical operator "=" as shown in the previous examples.
+```python
+x=3 #The "=" assigns the value 3 to the variable x, and now when we call x, it represents the value 3
+y=2.5 #And here, "=" assigns the value 2.5 to the variable y, now when we call y, it represents the value 2.5
+```
 
 # Let's Get Started
 ### Step 1: Let's Put Everything Together!
