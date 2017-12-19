@@ -154,12 +154,20 @@ print(7%3) #Prints the remainder of this expression`
 Output:
 `>> 1`
 
+"Syntax Error"
+What happens when you type in (3 2 +)?
+
 ### Data Types
 Data types refer to the kind of information that is being stored into a variable.
+
+"Syntax Error"
+What happens when we forget a quote at the end of a string? 'hello
 
 ### String Concatenation
 String concatenation is when you combine two strings to make a single string.
 
+"Syntax Error"
+What happens when we combine two different data types? e.g. "Hello" + 42
 ### Storing Values in Variables
 We can store certain values into variables using the logical operator "="
 
