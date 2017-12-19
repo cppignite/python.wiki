@@ -19,7 +19,7 @@ First, let us take a look at logical operators, which enable the code to make de
 * Assigns a variable to a value
 
 * Example: 
-```
+```python
 x=1 # Assigns the value ‘1’ to the variable x
 
 y=2 # Assigns the value '2' to the variable y
