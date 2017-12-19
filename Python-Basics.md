@@ -65,64 +65,94 @@ x != y # Tests if the value in x is NOT equal to the value in y
 
 * Example: 
 ```python
-x > y #Tests if the value in x is greater than the value in y
+x > y # Tests if the value in x is greater than the value in y
 ```
 
 ">="
 
 * Tests if the left value is greater than OR equal to the value on the right
 
-* Example: `x>=y #Tests if the value in x is greater than OR equal to the value in y`
+* Example: 
+```python
+x >= y # Tests if the value in x is greater than OR equal to the value in y
+```
 
 "<"
 
 * Tests if the left value is less than the value on the right
 
-* Example `x<y #Tests if the value in x is less than the value in y`
+* Example 
+```python
+x < y # Tests if the value in x is less than the value in y
+`
 
 "<="
 
 * Tests if the left value is less than OR equal to the value on the right
 
-* Example: `x<=y #Tests if the value in x is less than OR equal to the value in y`
+* Example: 
+```python
+x <= y # Tests if the value in x is less than OR equal to the value in y
+```
 
 Now for mathematical operators, which let the code perform mathematical expressions, such as addition, subtraction, multiplication, division, and much more.
 
 "+"
 * Performs addition
-* `print(2+2)`
-* `>> 4`
+```python
+print(2+2)
+````
+Output:
+`>> 4`
 
 "-"
 * Performs subtraction
-* `print(4-2)`
-* `>> 2`
+```python
+print(4-2)
+```
+Output:
+`>> 2`
 
 "*"
 * Performs multiplication
-* `print(9*9)`
-* `>> 81`
+```python
+print(9*9)
+```
+Output
+`>> 81`
 
 "**"
 * Creates an exponent
-* `print(2**3) #prints 2^3`
-* `>> 8`
+```python
+print(2**3) # prints 2^3
+```
+Output:
+`>> 8`
 
 "/"
 * Performs division
-* `print(6/3)`
-* `>> 2`
+```python
+print(6/3)
+```
+Output:
+`>> 2`
 
 "//"
 * Performs integer division (truncates the final value)
-* `print(7/2) #Truncates the decimal that is created from this expression`
-* `>> 3`
+```python
+print(7/2) # Truncates the decimal that is created from this expression
+```
+Output:
+`>> 3`
 * 7 divided by 2 is 3.5, but integer division will truncate the decimal, whether it be 3.1 or 3.9, // will make it 3
 
 "%"
 * Performs modulus (finds the remainder)
-* `print(7%3) #Prints the remainder of this expression`
-* `>> 1`
+```python
+print(7%3) #Prints the remainder of this expression`
+```
+Output:
+`>> 1`
 
 ### Data Types
 Data types refer to the kind of information that is being stored into a variable.
