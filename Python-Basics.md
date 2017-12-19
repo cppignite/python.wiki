@@ -10,6 +10,7 @@ We are going to want to display text on the screen. The way we do that is by the
 print("Hello World")
 ```
 Output:
+
 `>> Hello World` 
 
 ### Expressions
