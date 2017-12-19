@@ -59,7 +59,7 @@ Output:
 x != y # Tests if the value in x is NOT equal to the value in y
 ```
 
-### ">" 
+">" 
 
 * Tests if the left value is greater than the value on the right
 
@@ -68,7 +68,7 @@ x != y # Tests if the value in x is NOT equal to the value in y
 x > y #Tests if the value in x is greater than the value in y
 ```
 
-### ">="
+">="
 
 * Tests if the left value is greater than OR equal to the value on the right
 
