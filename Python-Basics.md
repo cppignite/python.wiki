@@ -164,5 +164,5 @@ String concatenation is when you combine two strings to make a single string.
 We can store certain values into variables using the logical operator "="
 
 # Let's Get Started
-### Step 1: Let's Print Something!
+### Step 1: Let's Put Everything Together!
 TBA
