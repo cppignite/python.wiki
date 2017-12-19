@@ -47,6 +47,7 @@ x == y # Tests if the value in the variable x is equal to the value in the varia
 print(x == y) # Should return false because x = 1 and y = 2
 ```
 Output:
+
 `>> false'
 
 "!="
