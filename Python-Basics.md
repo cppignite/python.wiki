@@ -19,15 +19,15 @@ First, let us take a look at logical operators, which enable the code to make de
 
 Colons can be used to align columns.
 
-| Operator        | Name           | Description  | Example |
-| :-------------: |:--------------:| -------------| ------- |
-| +               | right-aligned  | $1600        |         |
-| -               | centered       |   $12        |         |
-| *               | are neat       |    $1        |         |
-| /               | right-aligned  | $1600        |         |
-| //              | centered       |   $12        |         |
-| **              | are neat       |    $1        |         |
-| %               | right-aligned  | $1600        |         |
+| Operator        | Name               | Example      |
+| :-------------: |--------------------| -------------| 
+| +               | Addition           | 5 + 5 = 10   | 
+| -               | Subtraction        | 10 - 2 = 8   |
+| *               | Multiplication     | 4 * 3 = 12   |
+| /               | Division           | 4 / 2 = 2    |
+| //              | Integer Division   | 9//2 = 4     | 
+| **              | Exponentiation     | 3**2 = 9     | 
+| %               | Modulus            | 5 % 3 = 2    | 
 
 "="
 
