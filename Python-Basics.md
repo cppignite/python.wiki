@@ -19,11 +19,15 @@ First, let us take a look at logical operators, which enable the code to make de
 
 Colons can be used to align columns.
 
-| Operator        | Name           | Description  |
-| --------------- |:--------------:| -------------|
-| col 3 is        | right-aligned  | $1600        |
-| col 2 is        | centered       |   $12        |
-| zebra stripes   | are neat       |    $1        |
+| Operator        | Name           | Description  | Example |
+| :-------------: |:--------------:| -------------| ------- |
+| +               | right-aligned  | $1600        |         |
+| -               | centered       |   $12        |         |
+| *               | are neat       |    $1        |         |
+| /               | right-aligned  | $1600        |         |
+| //              | centered       |   $12        |         |
+| **              | are neat       |    $1        |         |
+| %               | right-aligned  | $1600        |         |
 
 "="
 
