@@ -17,6 +17,14 @@ Output:
 When coding in Python, there are both logical operators and mathematical operators that we can utilize for expressions.
 First, let us take a look at logical operators, which enable the code to make decisions based on the conditions provided by logic statements; statements or expressions created using logic operators. 
 
+Colons can be used to align columns.
+
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
 "="
 
 * Assigns a variable to a value
