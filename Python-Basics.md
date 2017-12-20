@@ -4,20 +4,22 @@ Teaches the basics of the programming language Python. Specifically, printing to
 
 # New Concepts
 ### Printing on the Screen
-We are going to want to display text on the screen. The way we do that is by the use of a Python function called print(). We can print strings such as
-
+print() is a Python function that allows us to display messages on the screen.
+For example:
 ```python
-print("Hello World")
+>>> print("Hello World")
+Hello World
+>>>
 ```
-Output:
-
-`>> Hello World` 
 
 ### Expressions
-When coding in Python, there are both logical operators and mathematical operators that we can utilize for expressions.
-First, let us take a look at logical operators, which enable the code to make decisions based on the conditions provided by logic statements; statements or expressions created using logic operators. 
-
-Colons can be used to align columns.
+Python can be used to interpret mathematical expressions.
+```python
+>>> 2 + 2
+4
+>>> 5 / 5
+1
+```
 
 | Operator        | Name               | Example      |
 | :-------------: |--------------------| -------------| 
@@ -29,180 +31,60 @@ Colons can be used to align columns.
 | **              | Exponentiation     | 3**2 = 9     | 
 | %               | Modulus            | 5 % 3 = 2    | 
 
-"="
-
-* Assigns a variable to a value
-
-* Example: 
-```python
-x = 1 # Assigns the value ‘1’ to the variable x
-
-y = 2 # Assigns the value '2' to the variable y
-
-print(x)
-print(y)
-```
-Output:
-```
->> 1
->> 2
-```
-
-"=="
-
-* Tests a value
-
-* Example: 
-```python
-x == y # Tests if the value in the variable x
-       # is equal to the value in the variable y
-print(x == y) # Should return false because x = 1 and y = 2
-```
-Output:
-
-`>> false`
-
-"!="
-
-* “Not equal”
-
-* Example: 
-```python
-x != y # Tests if the value in x is NOT equal to the value in y
-```
-
-">" 
-
-* Tests if the left value is greater than the value on the right
-
-* Example: 
-```python
-x > y # Tests if the value in x is greater than the value in y
-```
-
-">="
-
-* Tests if the left value is greater than OR equal to the value on the right
-
-* Example: 
-```python
-x >= y # Tests if the value in x is greater than OR equal to the value in y
-```
-
-"<"
-
-* Tests if the left value is less than the value on the right
-
-* Example 
-```python
-x < y # Tests if the value in x is less than the value in y
-```
-
-"<="
-
-* Tests if the left value is less than OR equal to the value on the right
-
-* Example: 
-```python
-x <= y # Tests if the value in x is less than OR equal to the value in y
-```
-
-Now for mathematical operators, which let the code perform mathematical expressions, such as addition, subtraction, multiplication, division, and much more.
-
-"+"
-* Performs addition
-```python
-print(2+2)
-````
-Output:
-`>> 4`
-
-"-"
-* Performs subtraction
-```python
-print(4-2)
-```
-Output:
-`>> 2`
-
-"*"
-* Performs multiplication
-```python
-print(9*9)
-```
-Output
-`>> 81`
-
-"**"
-* Creates an exponent
-```python
-print(2**3) # prints 2^3
-```
-Output:
-`>> 8`
-
-"/"
-* Performs division
-```python
-print(6/3)
-```
-Output:
-`>> 2`
-
-"//"
-* Performs integer division (truncates the final value)
-```python
-print(7/2) # Truncates the decimal that is created from this expression
-```
-Output:
-`>> 3`
-* 7 divided by 2 is 3.5, but integer division will truncate the decimal, whether it be 3.1 or 3.9, // will make it 3
-
-"%"
-* Performs modulus (finds the remainder)
-```python
-print(7%3) #Prints the remainder of this expression`
-```
-Output:
-`>> 1`
-
 ### Data Types
-Data types refer to the kind of information that is being stored into a variable. There are three types of data types we will be focusing on for now: ints, floats, and Strings.
+Computers work by manipulating data but different kinds of data need to be handled in different ways. Data types refer to the kind of information that needs to be processed. There are many data types but we will be focusing on three of them for now: integers, floating-point numbers, and strings.
 ##### INTS
-An int type variable stores an integer; a whole number.
-```python
-x=5 #Here, x is a variable with the data type int
-```
+An int data type is an integer; a whole number that may be positive, negative, or zero. 
+e.g. 3 or -10
 
 ##### FLOATS
-A float type variable stores a decimal.
-```python
-x=4.2 #This time, x is a decimal, so it is of the data type float
-```
+A float data type is a decimal number.
+e.g. 3.14 or 4.2
 
 ##### STRINGS
-A string type variable stores letters, or text.
-```python
-x="Hello World" #When storing a string, we use quotes, and here, x stores the string "Hello World"
-```
+A string data type is a set of characters and is represented by being in either between single quotes (e.g. 'hello world') or double quotes (e.g. "Hello" or "24").
 
 ### String Concatenation
-String concatenation is when you combine two strings to make a single string.
+String concatenation is when you combine two strings to make a single string. Strings can be concatenated using the `+` sign.
 ```python
-x="Hello"
-y="World"
-print(x+y)
+>>> print("Hello" + "world")
+Helloworld
 ```
-Output `>> HelloWorld`
+What happens if you try to concatenate a number to a string?
+```python
+>>> print("My favorite number is " + 13)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+TypeError: must be str, not int
+```
+In Python, string concatenation only works with other strings. Since `13` is a number and not a string, this produces an error.
+To concatenate a number to a string, you can convert a number to a string data type using the `str()` function.
+```python
+>>> 13
+13
+>>> str(13)
+'13'
+```
+`str(13)` returns a string representation of the number 13.
+We can use `str()` to fix the error in the previous example:
+```python
+>>> print("My favorite number is " + str(13))
+My favorite number is 13
+```
 
-### Storing Values in Variables
-We can store certain values into variables using the logical operator "=" as shown in the previous examples.
+### Variables
+A variable is used to store information in a program. You can think of a variable as a box, and we can store data inside the box. The box has a specific name that the developer chooses. Variable names should be specific and relevant so other developers can easily understand what information it is storing.
+![Image of a box representing a variable](https://ibb.co/nMBJLR)
+
+In mathematics, the equal sign `=` means equality, but in programming languages it means assignment. We're "assigning" a value to the variable.
+For example:
 ```python
-x=3 #The "=" assigns the value 3 to the variable x,
-    #And now when we call x, it represents the value 3
-y=2.5 #And here, "=" assigns the value 2.5 to the variable y
-      #Now when we call y, it represents the value 2.5
+>>> myName = "Bob"
+>>> myName
+'Bob'
 ```
+What happens to the old value when we assign the variable something new?
+The old value gets replaced, and the variable now holds the new value.
 
 # Let's Get Started
 ### Step 1: Let's Put Everything Together!
