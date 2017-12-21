@@ -1,4 +1,5 @@
 ### Lessons
+* [Install PyCharm IDE](https://github.com/cppignite/python/wiki/Install-PyCharm-IDE)
 * [1 - Python Basics](https://github.com/cppignite/python/wiki/Python-Basics)
 * [2 - Control Flow](https://github.com/cppignite/python/wiki/Control-Flow)
 * [3 - Functions](https://github.com/cppignite/python/wiki/Functions)
