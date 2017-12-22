@@ -3,9 +3,9 @@
 # New Concepts
 ### def Statement and Parameters
 ### return Statement
-**None value**
+  **None value**
 ### Local and Global Scope
-**global Statement**
+  **global Statement**
 ### Exception Handling
 
 # Activity
