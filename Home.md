@@ -12,7 +12,7 @@ We have several lessons available for public use:
 * [Pong](https://github.com/cppignite/python-lessons/wiki/Pong)
 
 ### Contact
-* [website](http://cppignite.com/)
-* [email](mailto:cppignite@gmail.com?Subject=Hello%20from%20Github!)
+* [website](www.cpp.edu/~ignite)
+* [email](mailto:ignite@cpp.edu?Subject=Hello%20from%20Github!)
 
 [![](http://cppignite.com/images/googleLogo.png)](https://ignitecs.withgoogle.com/)
