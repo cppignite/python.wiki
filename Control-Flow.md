@@ -115,7 +115,7 @@ Try to calculate their boolean value.
 
 ## Activity Answers
 #### A1
-###### 1. True 2.True 3. False 4. True
+###### 1. True 2. True 3. False 4. True
 #### A2
 ###### 1. False 2. True 3. False
 
