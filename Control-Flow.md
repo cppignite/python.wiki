@@ -56,7 +56,7 @@ Conditions are formulas written with boolean values or operators.
 That means all the previous examples are *conditions*!
 All of them used a boolean operator, and they give back a boolean value as result. 
 
-#### Activity
+#### Activity 1
 Now, we will show some more complicated conditions (boolean statements):
 Try to calculate their value!
 
@@ -66,12 +66,11 @@ Try to calculate their value!
 3. 42 == '42'
 4. 0 == 0.0
 ```
-###### 1. True 2.True 3. False 4. True
 
 ### Boolean Operators
 What if we want something more complicated? So far we have only 1 condition. What if we want multiple conditions or at least 1 condition to happen?
 ###### We will need to use Boolean Operators!
-Lets introduce them.
+Let's introduce them.
 
 ##### `and` 
 Conditions on both sides of this operator must be `True` for this to be `True`.
@@ -100,7 +99,7 @@ not 0 == 6 # True
 not 10 = 10.0 # False 
 ```
 
-### Activity: Complex Conditions
+### Activity 2: Complex Conditions
 Now, with these operators, we can write more complex conditions.
 Try to calculate their boolean value.
 
@@ -110,12 +109,17 @@ Try to calculate their boolean value.
 3. False or True and False 
 ```
 
-###### 1. False 2. True 3. False
 
 ### Flow of Control
 ### Import
 
-# Activity
+## Activity Answers
+#### A1
+###### 1. True 2.True 3. False 4. True
+#### A2
+###### 1. False 2. True 3. False
+
+
 ### Caesar Cipher
 
 # Summary
