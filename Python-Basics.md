@@ -74,7 +74,7 @@ My favorite number is 13
 
 ### Variables
 A variable is used to store information in a program. You can think of a variable as a box, and we can store data inside the box. The box has a specific name that the developer chooses. Variable names should be specific and relevant so other developers can easily understand what information it is storing.
-![Variable_Box](https://github.com/cppignite/python/blob/master/Basics/img/box.png)
+![Variable_Box](https://github.com/cppignite/python/blob/master/1_Basics/img/box.png)
 
 In mathematics, the equal sign `=` means equality, but in programming languages it means assignment. We're "assigning" a value to the variable.
 For example:
