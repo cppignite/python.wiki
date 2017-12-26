@@ -86,6 +86,19 @@ For example:
 What happens to the old value when we assign the variable something new?
 The old value gets replaced, and the variable now holds the new value.
 
+### The input() Function
+Here is where we introduce one of Python's pre-made functions, input(). Python includes a library of code already written by developers to be used by everyone, allowing the language to be extensible and make Python a more complete tool.
+
+input() is a function that allows the user to input a string on the Terminal and allow the Python program to interact with it. Think of the input() function as a black box where you don't need to worry about how it works, only what it does
+
+For example:
+```python
+>>> name = input()
+Diddy Kong
+>>> print('My name is ' + name)
+'My name is Diddy Kong'
+```
+
 # Let's Get Started
 ### Step 1: Let's Put Everything Together!
 Download the [SimpleCalculator.py](https://github.com/cppignite/python/blob/master/1_Basics/SimpleCalculator.py) program and let's identify/debug the basic concepts
