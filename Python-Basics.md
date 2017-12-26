@@ -88,4 +88,4 @@ The old value gets replaced, and the variable now holds the new value.
 
 # Let's Get Started
 ### Step 1: Let's Put Everything Together!
-TBA
+Download the ![SimpleCalculator.py](https://github.com/cppignite/python/blob/master/1_Basics/SimpleCalculator.py) program and let's identify/debug the basic concepts
