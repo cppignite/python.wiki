@@ -1,6 +1,6 @@
 
 # Overview
-We will be introducing the basics of the Python programming language. Specifically we will be addressing, printing to the screen, expressions, data types, string concatenation, and storing values into variables. 
+We will be introducing the basics of the Python programming language. Python is a powerful language used by Software Engineers today as a general purpose tool. Specifically we will be addressing, printing to the screen, expressions, data types, string concatenation, and storing values into variables. 
 
 # New Concepts
 ### Printing on the Screen
