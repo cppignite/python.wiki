@@ -3,6 +3,7 @@
 * [1 - Python Basics](https://github.com/cppignite/python/wiki/Python-Basics)
 * [2 - Control Flow](https://github.com/cppignite/python/wiki/Control-Flow)
 * [3 - Functions](https://github.com/cppignite/python/wiki/Functions)
+* [x - File Input/Output](https://github.com/cppignite/python/wiki/File-Input-and-Output)
 * [Rocks Paper Scissors](https://github.com/cppignite/python-lessons/wiki/Rocks-Paper-Scissors)
 * [Text Adventure](https://github.com/cppignite/python-lessons/wiki/Text-Adventure)
 * [Number Guessing Game](https://github.com/cppignite/python-lessons/wiki/Number-Guessing-Game)
