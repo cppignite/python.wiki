@@ -16,5 +16,47 @@ will be to fix.
 
 # New Concepts
 
-## Raising Exceptions
+## Syntax Errors
+Syntax errors are the most common errors while one is learning Python. The way 
+to read Syntax Errors is to determine what line the error is occuring at and
+find the error before the little arrow. In this case, the syntax error is
+caused by missing a colon (:) for the while statement.
+```python
+>>> while True print('Hello world')
+  File "<stdin>", line 1
+    while True print('Hello world')
+                   ^
+SyntaxError: invalid syntax
+```
+
+## Exceptions
+Even though code may be syntatically correct, it still may cause an error when
+the Python interpreter tries to run it. Exceptions are usually used in cases 
+where your program is expecting user input and the user may input something 
+you do not expect.
+```python
+>>> 5/0
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ZeroDivisionError: division by zero
+```
+
+### Handling Exceptions
+It is possible to handle exceptions so that your program can recover so that 
+your program knows how to deal with these errors instead of crashing 
+fantastically. This is done with the **try-except** block.
+```python
+while True:
+ numerator = int(input('Please enter a numerator: '))
+ denominator = int(input('Please enter a denominator: '))
+ try:
+   print(str(numerator/denominator)) 
+ except ZeroDivisionError:
+   print('You cannot divide by zero. Try again...')
+```
+If there are no problems with the code, the try block runs normally. If there
+is a problem inside of the try block, Python will jump straight to the except
+block. An except block can take a tuple containing multiple exception types.
+
+### Raising Execeptions
 
