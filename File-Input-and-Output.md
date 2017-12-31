@@ -204,11 +204,32 @@ the class is doing
 
 Luckily, you know some Python programming and you just learned how to do file
 input and output. You decided to randomize the order of questions so that each
-quiz is unique, making it impossible for a student to copy off of another. 
+quiz is unique, making it impossible for a student to copy off of another.
+
+This is what the program does:
+*  Creates 35 different quizzes
+*  Creates 50 multiple-choice questions for each quiz, in random order.
+*  Provides the correct answer and three random wrong answers for each question, in random order.
+*  Writes the quizzes to 35 text files.
+*  Writes the answer keys to 35 text files.
+
+How is this done? The code will:
+*  Store the states and their capitals in a dictionary
+*  Call open(), write(), and close() for the quiz and answer key text files
+*  Use random.shuffle() to randomize the order of the questions and multiple-choice options
+
+Break down the problem into steps:
+*  Step 1: Store the Quiz Data in a Dictionary (You will be given a file that has all of the states and capitals
+*  Step 2: Create the Quiz File and Shuffle the Question Order
+*  Step 3: Create the Answer Options
+*  Step 4: Write Content to the Quiz and Answer Key Files
+
+Also make sure as the teacher you tell the kids that want to cheat, "Git Rekt M8"
+
+[Example of output]
+[List of all US states and capitals](https://github.com/cppignite/python/blob/master/FileInputAndOutput/key.txt) 
 
 ## Solution
-
-[List of all US states and capitals](https://github.com/cppignite/python/blob/master/FileInputAndOutput/key.txt)
 
 [Implementation](https://github.com/cppignite/python/blob/master/FileInputAndOutput/randomQuizGenerator.py)
 
