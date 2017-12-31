@@ -3,7 +3,7 @@
 * [1 - Python Basics](https://github.com/cppignite/python/wiki/Python-Basics)
 * [2 - Control Flow](https://github.com/cppignite/python/wiki/Control-Flow)
 * [3 - Functions](https://github.com/cppignite/python/wiki/Functions)
-* [x - File Input/Output](https://github.com/cppignite/python/wiki/File-Input-and-Output)
+* [7 - File Input/Output](https://github.com/cppignite/python/wiki/File-Input-and-Output)
 * Modules
   * [Organizing Files](https://github.com/cppignite/python/wiki/Organizing-Files)
 * Uncategorized
