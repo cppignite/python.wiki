@@ -129,6 +129,7 @@ newZip.close()
 ```
 
 # Activity
+Towards the end of 2017, Apple Inc. has been caught slowing down older iPhones. Apple claims this is due to preserving stability caused by dying batteries. [Forbes does not agree.](https://www.forbes.com/sites/adamsarhan/2017/12/22/planned-obsolescence-apple-is-not-the-only-culprit/#113511833cf2) There are many reporters and tech aficionados who claim this is further evidence of "Planned Obsolescence", which is a term that describes companies designing products to fail after a certain amount of time to cause a user to "upgrade" by buying a new product after a certain amount of time
 # Summary
 The os and shutil modules provides functions for copying, moving, renaming, and
 deleting files. When wanting to perform operations on every file and folder
