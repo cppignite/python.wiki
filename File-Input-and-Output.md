@@ -181,7 +181,7 @@ interactive shell. Our code will work with any operating system.
 Hello [insert name]
 >> helloFile.close()
 
->> editFile = open(path, 'a') # if we just passed 'w', we would overwrite our data
+>> editFile = open(path, 'a') #if we just passed 'w', we would overwrite our data
 >> editFile = write('I like [insert food]')
 >> editFile = close()
 
@@ -193,6 +193,24 @@ I like [insert food]
 ```
 
 # Activity
+You are a geography teacher with 35 students in your class and you want to give
+a quiz on US state capitals. The point of this quiz is that you want to know 
+generally where students are at on the material so you know whether you should
+advance to newer material or you should spend more time on review to make sure
+everyone is caught up. However, you were a high schooler before and you 
+know some students will cheat off of each other as it's not hard
+to do so in a geography test. This means it's hard to get a good read on how
+the class is doing
+
+Luckily, you know some Python programming and you just learned how to do file
+input and output. You decided to randomize the order of questions so that each
+quiz is unique, making it impossible for a student to copy off of another. 
+
+## Solution
+
+[List of all US states and capitals](https://github.com/cppignite/python/blob/master/FileInputAndOutput/key.txt)
+
+[Implementation](https://github.com/cppignite/python/blob/master/FileInputAndOutput/randomQuizGenerator.py)
 
 
 # Summary
