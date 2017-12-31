@@ -4,6 +4,7 @@
 * [2 - Control Flow](https://github.com/cppignite/python/wiki/Control-Flow)
 * [3 - Functions](https://github.com/cppignite/python/wiki/Functions)
 * [7 - File Input/Output](https://github.com/cppignite/python/wiki/File-Input-and-Output)
+* [Debugging like a God](https://github.com/cppignite/python/wiki/Debugging)
 * Modules
   * [Organizing Files](https://github.com/cppignite/python/wiki/Organizing-Files)
 * Uncategorized
