@@ -11,8 +11,8 @@ want your program to follow. You can then break down the problem into easy,
 bite-sized chunks. 
 
 Python also has some tools that help you determine exactly what your program is
-doing and where it is going awry. The earlier you catch bugs, the easier they 
-will be to fix.
+doing and where it is going awry. We will be exploring those tools and they may 
+hopefully help you The earlier you catch bugs, the easier they will be to fix.
 
 # New Concepts
 
