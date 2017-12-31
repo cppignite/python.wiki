@@ -1,11 +1,11 @@
 # Overview
-Bram Cohen, the creator of BitTorrent wrote, "90% of coding is debugging. The
+Bram Cohen, the creator of BitTorrent, wrote "90% of coding is debugging. The
 other 10% is writing bugs". Even amongst Computer Science college students, 
 there is the belief that encountering bugs in the coding process is inevitable. 
-I just have a simple suggestion; get good.
+Here in Ignite, we have just a simple suggestion; get good.
 
 There is nothing inherent with coding that creates bugs. Computers do exactly
-what you tell it to do. My biggest recommendation to preventing bugs is to 
+what you tell it to do. Our biggest recommendation to preventing bugs is to 
 actually take out a sheet of paper and write down a roadmap of the logic you
 want your program to follow. You can then break down the problem into easy, 
 bite-sized chunks. 
