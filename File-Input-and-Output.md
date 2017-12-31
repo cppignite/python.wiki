@@ -48,6 +48,7 @@ output. Do not worry, we are more concerned with you trying out the functions
 so you can see what they do.
 
 **os.getcwd()** - gets current working directory
+
 **os.chdir(path)** - changes the directory
 
 ```python
@@ -226,7 +227,7 @@ Break down the problem into steps:
 
 Also make sure as the teacher you tell the kids that want to cheat, "**Git Rekt M8**"
 
-[Example of output](https://github.com/cppignite/python/blob/master/FileInputAndOutput/exampleOutput.zip)
+[Example of output](https://github.com/cppignite/python/tree/master/FileInputAndOutput/exampleOutput)
 
 [List of all US states and capitals](https://github.com/cppignite/python/blob/master/FileInputAndOutput/key.txt) 
 
