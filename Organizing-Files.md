@@ -129,7 +129,20 @@ newZip.close()
 ```
 
 # Activity
-Towards the end of 2017, Apple Inc. has been caught slowing down older iPhones. Apple claims this is due to preserving stability caused by dying batteries. [Forbes does not agree.](https://www.forbes.com/sites/adamsarhan/2017/12/22/planned-obsolescence-apple-is-not-the-only-culprit/#113511833cf2) There are many reporters and tech aficionados who claim this is further evidence of "Planned Obsolescence", which is a term that describes companies designing products to fail after a certain amount of time to cause a user to "upgrade" by buying a new product after a certain amount of time
+Towards the end of 2017, Apple Inc. has been caught slowing down older iPhones. Apple claims this is due to preserving stability caused by dying batteries. [Forbes does not agree.](https://www.forbes.com/sites/adamsarhan/2017/12/22/planned-obsolescence-apple-is-not-the-only-culprit/#113511833cf2) There are many reporters and tech aficionados who claim this is further evidence of "Planned Obsolescence", which is a term that describes companies designing products to fail after a certain amount of time to cause a user to "upgrade" by buying a new product after a certain amount of time. This is done to increase profits. Planned Obsolescence is a policy that's happening now and although devices are always replaceable; your photos and important documents are not. Let's protect ourselves.
+
+## Objective
+We will create a Python project that will allow us to back up a folder into a zip file. It is usually a good policy to back-up often so our program will allow the user to backup several versions of the same folder. (e.g. photos_1.zip, photos_2.zip, photos_3.zip, etc)
+
+**Step 1 - Figure out the ZIP File's Name** 
+Import the zipfile and os modules. We will use the basename of our folder and append a version number at the end. This is done by checking if there are previous versions first. We will store our new zipfile name into a separate string variable
+
+**Step 2 - Create the New ZIP File**
+Create a zipfile object with our new zipfile name and 'w' to allow us to write into it.
+
+**Step 3 - Walk the directory and add to the ZIP File**
+Use a series of for-loops and zipfile methods to add the files into our zipfile object.
+
 # Summary
 The os and shutil modules provides functions for copying, moving, renaming, and
 deleting files. When wanting to perform operations on every file and folder
