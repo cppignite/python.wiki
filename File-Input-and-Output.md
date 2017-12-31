@@ -224,7 +224,7 @@ Break down the problem into steps:
 *  Step 3: Create the Answer Options
 *  Step 4: Write Content to the Quiz and Answer Key Files
 
-Also make sure as the teacher you tell the kids that want to cheat, "Git Rekt M8"
+Also make sure as the teacher you tell the kids that want to cheat, "**Git Rekt M8**"
 
 [Example of output]
 
