@@ -129,7 +129,9 @@ newZip.close()
 ```
 
 # Activity
-Towards the end of 2017, Apple Inc. has been caught slowing down older iPhones. Apple claims this is due to preserving stability caused by dying batteries. [Forbes does not agree.](https://www.forbes.com/sites/adamsarhan/2017/12/22/planned-obsolescence-apple-is-not-the-only-culprit/#113511833cf2) There are many reporters and tech aficionados who claim this is further evidence of "Planned Obsolescence", which is a term that describes companies designing products to fail after a certain amount of time to cause a user to "upgrade" by buying a new product after a certain amount of time. This is done to increase profits. Planned Obsolescence is a policy that's happening now and although devices are always replaceable; your photos and important documents are not. Let's protect ourselves.
+    Towards the end of 2017, Apple Inc. has been caught slowing down older iPhones. Apple claims this is due to preserving stability caused by dying batteries. [Forbes does not agree.](https://www.forbes.com/sites/adamsarhan/2017/12/22/planned-obsolescence-apple-is-not-the-only-culprit/#113511833cf2) There are many reporters and tech aficionados who claim this is further evidence of ["Planned Obsolescence"](https://en.wikipedia.org/wiki/Planned_obsolescence), which is a term that describes companies designing products to fail after a certain amount of time to cause a user to "upgrade" by buying a new product after a certain amount of time. This is done to increase profits. 
+    Planned Obsolescence is a policy that's happening now and although devices are always replaceable; your photos and important documents are not. To kick consumers while they are down, many data recovery services charge $1 per 1 GB so recovering 100 GB will cost you $100. How many GB of data do you have in your computer?
+Let's protect ourselves.
 
 ## Objective
 We will create a Python project that will allow us to back up a folder into a zip file. It is usually a good policy to back-up often so our program will allow the user to backup several versions of the same folder. (e.g. photos_1.zip, photos_2.zip, photos_3.zip, etc)
