@@ -143,6 +143,11 @@ Create a zipfile object with our new zipfile name and 'w' to allow us to write i
 **Step 3 - Walk the directory and add to the ZIP File**
 Use a series of for-loops and zipfile methods to add the files into our zipfile object.
 
+### Solution
+Please give an honest effort before comparing your code with ours. Unzip our example folder first before you run the program
+[Implementation](https://github.com/cppignite/python/blob/master/Modules/OrganizingFiles/pbackup.py)
+[Example folder](https://github.com/cppignite/python/blob/master/Modules/OrganizingFiles/cuteStuff.zip)
+
 # Summary
 The os and shutil modules provides functions for copying, moving, renaming, and
 deleting files. When wanting to perform operations on every file and folder
