@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/DANZ96H.png)
-IgniteCS is an after school program that aims to expose high school students to Computer Science in a fun and friendly environment. Please feel free to browse our pictures available on [Facebook].(https://www.facebook.com/cppignite) This repository stores an ignite series based solely on python related lessons.
+IgniteCS is an after school program that aims to expose high school students to Computer Science in a fun and friendly environment. Please feel free to browse our pictures available on [Facebook](https://www.facebook.com/cppignite). This repository stores an ignite series based solely on python related lessons.
 
 We have several lessons available for public use: 
 ### Lessons
