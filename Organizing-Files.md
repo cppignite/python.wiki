@@ -145,7 +145,9 @@ Use a series of for-loops and zipfile methods to add the files into our zipfile 
 
 ### Solution
 Please give an honest effort before comparing your code with ours. Unzip our example folder first before you run the program
+
 [Implementation](https://github.com/cppignite/python/blob/master/Modules/OrganizingFiles/pbackup.py)
+
 [Example folder](https://github.com/cppignite/python/blob/master/Modules/OrganizingFiles/cuteStuff.zip)
 
 # Summary
