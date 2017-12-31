@@ -48,6 +48,7 @@ output. Do not worry, we are more concerned with you trying out the functions
 so you can see what they do.
 
 **os.getcwd()** - gets current working directory
+
 **os.chdir(path)** - changes the directory
 
 ```python
