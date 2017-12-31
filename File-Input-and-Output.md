@@ -227,6 +227,7 @@ Break down the problem into steps:
 Also make sure as the teacher you tell the kids that want to cheat, "Git Rekt M8"
 
 [Example of output]
+
 [List of all US states and capitals](https://github.com/cppignite/python/blob/master/FileInputAndOutput/key.txt) 
 
 ## Solution
