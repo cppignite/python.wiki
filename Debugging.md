@@ -22,6 +22,8 @@ We will learn how to:
 
 * Uncover logic bugs quickly from sanity checks with **Assertions**
 
+* A more systematic way of checking variables with **Logging**
+
 # New Concepts
 
 ## Syntax Errors
@@ -129,3 +131,4 @@ because it will allow you to fix the problem quickly instead of noticing it
 later down the line, with much headache.
 
 ## Logging
+
