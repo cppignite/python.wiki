@@ -18,8 +18,8 @@ hopefully help you The earlier you catch bugs, the easier they will be to fix.
 
 ## Syntax Errors
 Syntax errors are the most common errors while one is learning Python. The way 
-to read Syntax Errors is to determine what line the error is occuring at and
-find the error before the little arrow. In this case, the syntax error is
+to read Syntax Errors is to **determine what line the error is occurring at and
+find the error before the little arrow**. In this case, the syntax error is
 caused by missing a colon (:) for the while statement.
 ```python
 >>> while True print('Hello world')
@@ -31,9 +31,9 @@ SyntaxError: invalid syntax
 
 ## Exceptions
 Even though code may be syntatically correct, it still may cause an error when
-the Python interpreter tries to run it. Exceptions are usually used in cases 
+the Python interpreter tries to run it. Exceptions are **usually used in cases 
 where your program is expecting user input and the user may input something 
-you do not expect.
+you do not expect.**
 ```python
 >>> 5/0
 Traceback (most recent call last):
