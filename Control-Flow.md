@@ -109,9 +109,82 @@ Try to calculate their boolean value.
 3. False or True and False 
 ```
 
+### Bonus Questions :3
+These are harder ;3c
+
+```
+1. 3 > 2 > 1 < 10
+2. 1 and True
+3. not not True or not not False
+```
 
 ### Flow of Control
-### Import
+Now, we can use these conditions to control programs!
+
+#### `if` statement
+The if statement executes commands base on the boolean value of the condition.
+As an Example:
+```
+condition = True #False
+if condition:
+    print('condition is True!')
+else:
+    print('Condition is False.')
+```
+Here, we have the condition to be `True`, so then we will print out 'condition is True!'
+
+Now, let's amp it up!
+#### `while` statement
+The while statement executes commands until the condition is no longer `True`.
+Lets look at an example:
+
+```
+condition = 0
+while condition < 5:
+    print(cond)
+    cond = cond + 1
+```
+This code will print out the following:
+```
+0
+1
+2
+3
+4
+```
+
+Last but not least, let's look at the 'for' statement.
+
+#### 'for' statement
+The for statement executes commands a set number of times. Precisely, it goes over a list of things, and stop when it runs out.
+
+Let's solidify this concept with an example:
+```
+for i in range(4):
+    print(2*i)
+```
+The output of this program would be:
+```
+0
+2
+4
+6
+```
+
+The `range(n)` function returns a list of numbers in order from `0` to `n-1`. so `range(4)` give us `0, 1, 2, 3`.
+So the `for` loop goes from 0 to 3.
+### `import` statement
+The `import` statements are useful for bringing in other programs and functions.
+There are many packages that can be used so we do not have to write them ourselves!
+
+```
+import math
+print(math.pi)
+```
+The output:
+```
+3.141592653589793
+```
 
 ## Activity Answers
 #### A1
@@ -119,8 +192,7 @@ Try to calculate their boolean value.
 #### A2
 ###### 1. False 2. True 3. False
 
-
-### Caesar Cipher
+### [Master Activity TBA]
 
 # Summary
 # Practice Problems
