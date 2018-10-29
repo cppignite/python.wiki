@@ -12,7 +12,7 @@ You can do two things with functions:
 * Call it
 
 # New Concepts
-### def Statement and Parameters
+### def Statement
 Here is how you define a function in python:
 > def test():
 The **def** signals the computer that you're defining a function.
@@ -30,8 +30,24 @@ def uglyShoes():
 In this case, the `print('what are those???')` will be executed if you call the function as follows:
 
 `uglyShoes()`
+### Parameters
+Most of the time, you will want your functions to take in some values to do something. You can do this by define parameters in your function.
+For example:
+```
+def plus(a,b):
+   print(a+b)
+plus(5,6) #this will return 11
+```
 ### return Statement
-  **None value**
+In Python, a function can return any value that you want. 
+For example:
+```
+def plus(a,b):
+   return a+b
+c = plus(4,5)
+print(c) #9
+```
+A function can also return no value.
 ### Local and Global Scope
   **global Statement**
 ### Exception Handling
